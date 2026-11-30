@@ -1,5 +1,5 @@
 # Syed Salman Khalid, FRAeS
-**Chief Technology Officer | Systems Engineer | AI & MCP Application Developer**
+**Chief Technology Advisor/Officer | Systems Engineer | AI & MCP Application Developer**
 
 📍 Islamabad, Pakistan · ✉️ syedsalmankhalid@yahoo.com · 🔗 [LinkedIn](https://www.linkedin.com/in/syed-salman-khalid-fraes-b89aa538) · 💻 [GitHub](https://github.com/syedsalmankhalid)
 
